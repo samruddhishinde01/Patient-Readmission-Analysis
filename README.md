@@ -76,15 +76,15 @@ The Power BI report contains three pages:
 
 ### Page 1 – Readmission Overview
 
-[Readmission Overview Dashboard](Dashboard_Screenshot/page1.png)
+![Readmission Overview Dashboard](Dashboard_Screenshot/page1.png)
 
 ### Page 2 – Patient Risk Analysis
 
-[Patient Risk Analysis Dashboard](Dashboard_Screenshot/page2.png)
+![Patient Risk Analysis Dashboard](Dashboard_Screenshot/page2.png)
 
 ### Page 3 – Discharge Analysis
 
-[Discharge Analysis Dashboard](Dashboard_Screenshot/page3.png)
+![Discharge Analysis Dashboard](Dashboard_Screenshot/page3.png)
 
 ## Conclusion
 
